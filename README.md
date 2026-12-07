@@ -1,5 +1,4 @@
-# 👋 Hello, I'm Govind Kumar Ray
-
+# 👋 Hello, I'm MindTOMachine
 ### Software Engineer | Problem Solver | Technology Enthusiast
 
 **My journey is not defined by a programming language or technology stack. It is driven by engineering, problem-solving, continuous learning, and building meaningful software solutions.**
